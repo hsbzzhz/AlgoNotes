@@ -57,3 +57,5 @@
 4. k8s滚动重启
    - `kubectl -n data-platform rollout restart deployment/****-platform-backend` ：立即重建pod
    - `kubectl -n data-platform rollout status deployment/hyundai-platform-backend`：查看启动结果
+   - `kubectl -n data-platform describe pod <新Pod名称>`：查看pod事件
+   - `kubectl -n data-platform logs <新Pod名称> --tail=100`：查看日志

@@ -53,3 +53,7 @@
 3. docker run
     - `docker run -p 4000:80 helloworld`：创建启动镜像helloworld的容器，容器内的80端口映射在宿主机的4000端口上（每次运行都会创建新的容器）
     - `docker start|stop|restart 5fe8650b7245`：启动|停止|重启 容器
+  
+4. k8s滚动重启
+   - `kubectl -n data-platform rollout restart deployment/****-platform-backend` ：立即重建pod
+   - `kubectl -n data-platform rollout status deployment/hyundai-platform-backend`：查看启动结果

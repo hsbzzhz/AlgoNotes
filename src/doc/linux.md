@@ -12,9 +12,11 @@
 1. 创建空文件：touch
 2. 创建目录：mkdir
 3. 查看文件内容：`cat desc.txt`
+   - `find . -type f -name "*.log"` 递归查找日志文件
 4. 分页查看文件内容：`more desc.txt`
 5. 查看文件尾内容：`tail -100 desc.txt`：查看desc.txt的最后100行内容
-   - `tail -f /home/studio/logs/runlog/info.log` 循环读取日志
+   - `tail -f /home/studio/logs/runlog/info.log`：实时读取日志
+   - `tail -n 100 -f airflow.log`：显示最近100行并持续刷新
 6. 日志查询
     - `cat info.log | grep -C 20 metaone`：查询关键字*metaone*前后20行的日志
     - `grep '2023-08-02 09:' logs_2023_08_02.log`：查询时间开头的日志记录（一般用的比较多）
